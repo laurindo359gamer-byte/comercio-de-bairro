@@ -1,0 +1,16 @@
+{
+  "name": "comercio-de-bairro",
+  "version": "1.0.0",
+  "description": "Plataforma de Mapeamento e Apoio ao Comércio Popular de Bairro – Projeto de Extensão IV (Ciência da Computação, UNIJORGE)",
+  "main": "src/server.js",
+  "private": true,
+  "license": "MIT",
+  "author": "Solon Martinez Padilha e Lucas Batista Ferreira",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch src/server.js",
+    "seed": "node --disable-warning=ExperimentalWarning scripts/seed.js",
+    "test": "node --disable-warning=ExperimentalWarning --test tests/*.test.js"
+  }
+}

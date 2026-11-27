@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comércio de Bairro – encontre serviços perto de você</title>
+  <meta name="description" content="Catálogo comunitário do comércio popular do bairro: quitandas, salões, oficinas, costureiras, feirantes e prestadores de serviço.">
+  <meta name="theme-color" content="#0b6b3a">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <a class="marca" href="#/" aria-label="Comércio de Bairro, página inicial">
+      <img src="/icons/icon.svg" alt="" width="36" height="36">
+      <span>Comércio de Bairro</span>
+    </a>
+    <nav aria-label="Menu principal">
+      <a href="#/" data-nav="busca">Buscar</a>
+      <a href="#/painel" data-nav="painel" id="link-painel">Meu negócio</a>
+      <a href="#/entrar" data-nav="entrar" id="link-entrar">Entrar</a>
+      <button type="button" id="botao-sair" class="link" hidden>Sair</button>
+    </nav>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <noscript><p class="aviso">Ative o JavaScript para usar o Comércio de Bairro.</p></noscript>
+  </main>
+
+  <div id="mensagem" class="mensagem" role="status" aria-live="polite" hidden></div>
+
+  <footer class="rodape">
+    <p>Projeto de Extensão IV – Ciência da Computação · UNIJORGE · Salvador, 2026</p>
+    <p>Mapas © colaboradores do <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap</a></p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="anonymous" defer></script>
+  <script src="/app.js" defer></script>
+</body>
+</html>

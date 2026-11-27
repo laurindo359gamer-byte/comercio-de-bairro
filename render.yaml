@@ -1,0 +1,12 @@
+# Implantação no Render (https://render.com) a partir do repositório GitHub.
+services:
+  - type: web
+    name: comercio-de-bairro
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/saude
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: NODE_ENV
+        value: production
